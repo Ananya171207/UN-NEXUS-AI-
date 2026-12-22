@@ -1,0 +1,93 @@
+/* =========================================
+   UN NEXUS AI — PASTEL DESIGN SYSTEM
+   Primary palette: Lavender, Sage Mint, Sky Blue
+========================================= */
+
+:root {
+  color-scheme: light;
+
+  /* App surfaces */
+  --bg-app: #F7F8F6;
+  --bg-chrome: #F0EDF6;
+  --surface-1: #FFFFFF;
+  --surface-2: #F3F3F6;
+  --surface-3: #EAE7F1;
+
+  /* Borders */
+  --border: #E4E5E8;
+  --border-strong: #D1D3DA;
+
+  /* Text */
+  --text: #30323B;
+  --text-muted: #666B75;
+  --text-dim: #898E98;
+
+  /* Primary palette — Lavender */
+  --accent: #79699B;
+  --accent-soft: #EEE9F7;
+  --lavender: #E9E2F7;
+  --lavender-strong: #79699B;
+
+  /* Secondary palette — Sage Mint */
+  --teal: #64836F;
+  --green: #64836F;
+  --sage: #DFECE3;
+  --sage-strong: #64836F;
+
+  /* Supporting palette — Sky Blue */
+  --blue: #6486A5;
+  --sky: #DDEBF7;
+  --sky-strong: #6486A5;
+
+  /* Restrained semantic accents — same three-colour palette */
+--amber: #6486A5;       /* Sky blue: moderate */
+--orange: #79699B;      /* Lavender: high */
+--red: #594875;         /* Deep lavender: critical */
+
+/* Soft status backgrounds */
+--green-soft: #E7F0E8;
+--amber-soft: #DDEBF7;
+--red-soft: #EEE9F7;
+--blue-soft: #DDEBF7;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SF Mono', Consolas, monospace;
+
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-md: 13px;
+  --fs-lg: 15px;
+  --fs-xl: 22px;
+  --fs-2xl: 28px;
+
+  /* Spacing */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 28px;
+
+  /* Shape */
+  --radius-sm: 7px;
+  --radius: 12px;
+
+  /* Soft shadows */
+  --shadow:
+    0 1px 3px rgba(45, 48, 60, 0.04),
+    0 4px 14px rgba(45, 48, 60, 0.045);
+
+  --shadow-hover:
+    0 3px 8px rgba(45, 48, 60, 0.06),
+    0 10px 26px rgba(45, 48, 60, 0.075);
+
+  --shadow-pop: 0 8px 28px rgba(45, 48, 60, 0.12);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layout */
+  --sidebar-w: 232px;
+  --topbar-h: 56px;
+}

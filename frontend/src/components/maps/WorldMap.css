@@ -1,0 +1,135 @@
+.world-map {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  background: #EAF1F5;
+  z-index: 1;
+}
+
+/* Keep OpenStreetMap tiles light, neutral and easy to read */
+.world-map .leaflet-tile-pane {
+  filter: grayscale(0.35) saturate(0.72) brightness(1.04);
+}
+
+/* Zoom controls */
+.world-map .leaflet-control-zoom {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.world-map .leaflet-control-zoom a {
+  background: #FFFFFF;
+  color: var(--text);
+  border-bottom-color: var(--border);
+  transition: background 0.2s, color 0.2s;
+}
+
+.world-map .leaflet-control-zoom a:hover {
+  background: var(--lavender);
+  color: var(--accent);
+}
+
+/* Attribution */
+.world-map .leaflet-control-attribution {
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--text-dim);
+  font-size: 10px;
+}
+
+.world-map .leaflet-control-attribution a {
+  color: var(--accent);
+}
+
+/* Tooltips */
+.world-map .leaflet-tooltip {
+  background: #FFFFFF;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-pop);
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+}
+
+.world-map .leaflet-tooltip-top::before {
+  border-top-color: var(--border);
+}
+
+/* PINS */
+
+.pin-wrap {
+  background: none;
+  border: 0;
+}
+
+.pin {
+  position: relative;
+  display: block;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.pin-low {
+  --sev: #43845F; /* More visible sage green */
+}
+
+.pin-moderate {
+  --sev: #477FAF; /* Clearer sky blue */
+}
+
+.pin-high {
+  --sev: #665087; /* Rich, darker purple */
+}
+
+.pin-critical {
+  --sev: #49345F; /* Deep plum */
+}
+
+.pin-none {
+  --sev: var(--text-dim);
+}
+
+.pin-dot {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--sev);
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 1.5px var(--sev);
+  transition: transform 0.25s var(--ease);
+}
+
+.pin:hover .pin-dot {
+  transform: scale(1.3);
+}
+
+.pin-ring {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--sev);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* High, critical and selected pins pulse */
+.pin-high .pin-ring,
+.pin-critical .pin-ring,
+.pin-selected .pin-ring {
+  animation: pulse-ring 2.2s ease-out infinite;
+}
+
+.pin-selected .pin-dot {
+  transform: scale(1.35);
+  border-color: #FFFFFF;
+  box-shadow: 0 0 0 2px #665087;
+}
